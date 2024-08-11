@@ -14,4 +14,4 @@ The Public IP Can be made zone redundant or can be pinned to a particular Availa
 
 Public IP Created can than be attached to outbound connectivity by attaching to VM or can be used to NAT Gateway
 
-Screenshot 2024-08-11 at 12.12.24 PM.png
+![Screenshot 2024-08-11 at 12 12 24 PM](https://github.com/user-attachments/assets/016cb403-5ce1-45d7-b273-ffd7309648d0)
