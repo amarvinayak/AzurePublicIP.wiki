@@ -13,3 +13,5 @@ To Use Public IP for Publicly Accessible Inbound Resource User can choose to cre
 The Public IP Can be made zone redundant or can be pinned to a particular Availability Zone.
 
 Public IP Created can than be attached to outbound connectivity by attaching to VM or can be used to NAT Gateway
+
+Screenshot 2024-08-11 at 12.12.24 PM.png
